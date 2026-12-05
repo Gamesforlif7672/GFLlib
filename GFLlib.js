@@ -1,4 +1,4 @@
-GFLlib = {
+const GFLlib = {
     functions: {
         display: {
             hide: function hide(id) {document.getElementById(id).style.display = "none"},
